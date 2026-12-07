@@ -1,0 +1,7 @@
+{
+  "package": "binance-bybit-perp-bot",
+  "target": "Binance & Bybit USDT-M Futures Funding & Grid Bot",
+  "version": "v3.5.0",
+  "arch": "x86_64",
+  "salt": "725b1a"
+}
